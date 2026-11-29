@@ -1411,9 +1411,9 @@
   },
   {
     "id": 143,
-    "name": "Spa Kit Gift Box",
+    "name": "Lavender Spa Gift Box",
     "category": "Pamper & Unwind",
-    "price": 99.0,
+    "price": 108.0,
     "image": "https://m.media-amazon.com/images/I/71IlDcJUCZL._SX679_.jpg",
     "url": "https://amzn.to/4mnDezP",
     "rating": 4.0,
@@ -1603,7 +1603,7 @@
     "id": 162,
     "name": "NEST New York Reed Diffuser, Cedar Leaf & Lavender",
     "category": "Pamper & Unwind",
-    "price": 62.0,
+    "price": 65.0,
     "image": "https://m.media-amazon.com/images/I/71B7ApwPF0L._AC_SX679_.jpg",
     "url": "https://amzn.to/3HcmNY1",
     "rating": 4.5,
@@ -1613,7 +1613,7 @@
     "id": 163,
     "name": "NEST New York Scented Classic 60-Hour Candle",
     "category": "Pamper & Unwind",
-    "price": 48.0,
+    "price": 50.0,
     "image": "https://m.media-amazon.com/images/I/61ZUjCD-i8L._AC_SX679_.jpg",
     "url": "https://amzn.to/4mbxIzW",
     "rating": 4.5,
@@ -1633,7 +1633,7 @@
     "id": 165,
     "name": "NEST New York Candle, Himalayan Salt & Rosewater",
     "category": "Pamper & Unwind",
-    "price": 48.0,
+    "price": 50.0,
     "image": "https://m.media-amazon.com/images/I/61gJf-jxZgL._AC_SX679_.jpg",
     "url": "https://amzn.to/4l25LcU",
     "rating": 4.5,
@@ -1663,7 +1663,7 @@
     "id": 168,
     "name": "Lancôme La Vie Est Belle Eau de Parfum",
     "category": "Pamper & Unwind",
-    "price": 86.0,
+    "price": 95.0,
     "image": "https://m.media-amazon.com/images/I/71abXn-lnhL._SX522_.jpg",
     "url": "https://amzn.to/45rtJtx",
     "rating": 4.5,
@@ -1673,7 +1673,7 @@
     "id": 169,
     "name": "Versace Yellow Diamond Eau de Toilette Spray",
     "category": "Pamper & Unwind",
-    "price": 61.99,
+    "price": 69.98,
     "image": "https://m.media-amazon.com/images/I/512sLSXLuYL._SX679_.jpg",
     "url": "https://amzn.to/4lLI7Te",
     "rating": 4.5,
@@ -1923,7 +1923,7 @@
     "id": 194,
     "name": "Bath Tub Pillow Headrest",
     "category": "Pamper & Unwind",
-    "price": 24.98,
+    "price": 27.99,
     "image": "https://m.media-amazon.com/images/I/61B+vIGPiOL._AC_SX679_.jpg",
     "url": "https://amzn.to/3U4L2Kz",
     "rating": 4.5,
@@ -1943,9 +1943,9 @@
     "id": 196,
     "name": "My Last Nerve Lavender Scented Candle",
     "category": "Pamper & Unwind",
-    "price": 16.99,
-    "image": "https://m.media-amazon.com/images/I/61JHENbanbL._AC_SX679_.jpg",
-    "url": "https://amzn.to/44vp8WU",
+    "price": 14.98,
+    "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61XtVOVV0vL._AC_SL1500_.jpg",
+    "url": "https://link.amazon/B00Tn50GN",
     "rating": 4.5,
     "badge": ""
   },
@@ -1953,7 +1953,7 @@
     "id": 197,
     "name": "Womens Fuzzy Open-toe Slippers",
     "category": "Pamper & Unwind",
-    "price": 29.99,
+    "price": 34.99,
     "image": "https://m.media-amazon.com/images/I/8162N40KBCL._AC_SY695_.jpg",
     "url": "https://amzn.to/45qk72d",
     "rating": 4.5,
@@ -2543,7 +2543,7 @@
     "id": 256,
     "name": "Earthley Wellnes Magnesium Lotion for Rest & Relaxation",
     "category": "Pamper & Unwind",
-    "price": 24.99,
+    "price": 27.98,
     "image": "https://m.media-amazon.com/images/I/61-Z0hz8s1L._SX679_.jpg",
     "url": "https://amzn.to/4lTv6qK",
     "rating": 4.5,
@@ -2593,7 +2593,7 @@
     "id": 261,
     "name": "Ancient Greek Remedy After Shower Body Oil",
     "category": "Pamper & Unwind",
-    "price": 14.99,
+    "price": 18.99,
     "image": "https://m.media-amazon.com/images/I/71kEDXCn65L._SY879_.jpg",
     "url": "https://amzn.to/4kYEGr3",
     "rating": 4.5,
@@ -2613,7 +2613,7 @@
     "id": 263,
     "name": "Santa Barbara Design Studio Cooling Stone Eye Orbits",
     "category": "Pamper & Unwind",
-    "price": 17.26,
+    "price": 22.99,
     "image": "https://m.media-amazon.com/images/I/71zEjiLN7XL._AC_SX679_.jpg",
     "url": "https://amzn.to/3H0KWAT",
     "rating": 4.0,
@@ -2621,16 +2621,6 @@
   },
   {
     "id": 264,
-    "name": "KOA ROY Wellness Cube",
-    "category": "Pamper & Unwind",
-    "price": 30.0,
-    "image": "https://m.media-amazon.com/images/I/51QWgcEKzDL._SY800_.jpg",
-    "url": "https://amzn.to/3Hg8OQS",
-    "rating": 4.5,
-    "badge": ""
-  },
-  {
-    "id": 265,
     "name": "Muscle Relief Essential Oil Roll-On",
     "category": "On The Go Essentials",
     "price": 8.95,
@@ -2640,7 +2630,7 @@
     "badge": ""
   },
   {
-    "id": 266,
+    "id": 265,
     "name": "Yoga Bag",
     "category": "Thoughtful Gifts",
     "price": 16.79,
@@ -2650,7 +2640,7 @@
     "badge": ""
   },
   {
-    "id": 267,
+    "id": 266,
     "name": "Yoga Bag",
     "category": "Thoughtful Gifts",
     "price": 17.98,
@@ -2660,7 +2650,7 @@
     "badge": ""
   },
   {
-    "id": 268,
+    "id": 267,
     "name": "Yoga Bag",
     "category": "Thoughtful Gifts",
     "price": 21.99,
@@ -2670,27 +2660,27 @@
     "badge": ""
   },
   {
-    "id": 269,
+    "id": 268,
     "name": "Muscle Relief Essential Oil Roll-On",
     "category": "Pamper & Unwind",
-    "price": 8.95,
+    "price": 12.95,
     "image": "https://m.media-amazon.com/images/I/71bHrMU+bVL._AC_SX679_.jpg",
     "url": "https://amzn.to/4otomBC",
     "rating": 4.5,
     "badge": ""
   },
   {
-    "id": 270,
+    "id": 269,
     "name": "Lavender Linen & Room Spray",
     "category": "Pamper & Unwind",
-    "price": 12.99,
+    "price": 13.99,
     "image": "https://m.media-amazon.com/images/I/71j+LWqYpNL._AC_SX679_.jpg",
     "url": "https://amzn.to/3USoWeB",
     "rating": 4.5,
     "badge": ""
   },
   {
-    "id": 271,
+    "id": 270,
     "name": "Massage Roller Ball",
     "category": "Pamper & Unwind",
     "price": 7.49,
@@ -2700,7 +2690,7 @@
     "badge": ""
   },
   {
-    "id": 272,
+    "id": 271,
     "name": "The Let Them Theory",
     "category": "Thoughtful Gifts",
     "price": 15.68,
@@ -2710,7 +2700,7 @@
     "badge": ""
   },
   {
-    "id": 273,
+    "id": 272,
     "name": "Sculpting Guasha for Body Eyes & Jawline",
     "category": "Pamper & Unwind",
     "price": 7.98,
@@ -2720,7 +2710,7 @@
     "badge": ""
   },
   {
-    "id": 274,
+    "id": 273,
     "name": "Hygge Spaces for Relaxation Coloring Book",
     "category": "Mindfulness",
     "price": 9.99,
@@ -2730,7 +2720,7 @@
     "badge": ""
   },
   {
-    "id": 275,
+    "id": 274,
     "name": "Microwave Unscented Heating Pad for Pain Relief",
     "category": "Thoughtful Gifts",
     "price": 19.79,
@@ -2740,7 +2730,7 @@
     "badge": ""
   },
   {
-    "id": 276,
+    "id": 275,
     "name": "Zen Face Planter Pot Peaceful Woman's Bust",
     "category": "Mindfulness",
     "price": 9.5,
@@ -2750,7 +2740,7 @@
     "badge": ""
   },
   {
-    "id": 277,
+    "id": 276,
     "name": "Unique Plant Container Face Planter Pot Woman's Head",
     "category": "Thoughtful Gifts",
     "price": 9.5,
@@ -2760,7 +2750,7 @@
     "badge": ""
   },
   {
-    "id": 278,
+    "id": 277,
     "name": "Zodiac Scented Candles All-Natural Soy & Coconut Wax",
     "category": "Thoughtful Gifts",
     "price": 48.99,
@@ -2770,7 +2760,7 @@
     "badge": ""
   },
   {
-    "id": 279,
+    "id": 278,
     "name": "Positive Sunflower Doll Crochet - This is A Little Reminder",
     "category": "Thoughtful Gifts",
     "price": 13.99,
@@ -2780,7 +2770,7 @@
     "badge": ""
   },
   {
-    "id": 280,
+    "id": 279,
     "name": "Ekouaer Silk Satin Pajamas Set",
     "category": "Sleep Well",
     "price": 33.99,
@@ -2790,7 +2780,7 @@
     "badge": ""
   },
   {
-    "id": 281,
+    "id": 280,
     "name": "Pillow Sleep Spray Mist for Deep Sleep & Anxiety Relief Aid",
     "category": "Sleep Well",
     "price": 16.88,
@@ -2800,7 +2790,7 @@
     "badge": ""
   },
   {
-    "id": 282,
+    "id": 281,
     "name": "LifePro Massage Gun",
     "category": "Stress Relief",
     "price": 59.99,
@@ -2810,17 +2800,17 @@
     "badge": ""
   },
   {
-    "id": 283,
+    "id": 282,
     "name": "THE COMFY Original | Sherpa Lined Microfiber Fleece Wearable Blanket",
     "category": "Pamper & Unwind",
-    "price": 67.0,
+    "price": 59.99,
     "image": "https://m.media-amazon.com/images/I/51NUn0wGx7L._AC_SX679_.jpg",
     "url": "https://amzn.to/48b7GcA",
     "rating": 5.0,
     "badge": ""
   },
   {
-    "id": 284,
+    "id": 283,
     "name": "Happy Healthy Hippie DIM Supplement + Probiotics",
     "category": "Mood Booster",
     "price": 27.95,
@@ -2830,7 +2820,7 @@
     "badge": ""
   },
   {
-    "id": 285,
+    "id": 284,
     "name": "Kimono Robe Loungewear Bathrobe",
     "category": "Pamper & Unwind",
     "price": 33.99,
@@ -2840,7 +2830,7 @@
     "badge": ""
   },
   {
-    "id": 286,
+    "id": 285,
     "name": "Gaiam Yoga Bolster",
     "category": "Stress Relief",
     "price": 47.65,
@@ -2850,7 +2840,7 @@
     "badge": ""
   },
   {
-    "id": 287,
+    "id": 286,
     "name": "Embroidery Kit for Beginners",
     "category": "Mindfulness",
     "price": 15.99,
@@ -2860,7 +2850,7 @@
     "badge": ""
   },
   {
-    "id": 288,
+    "id": 287,
     "name": "Embroidery Kit for Adult Beginners",
     "category": "Mindfulness",
     "price": 15.99,
@@ -2870,7 +2860,7 @@
     "badge": ""
   },
   {
-    "id": 289,
+    "id": 288,
     "name": "Hatch Restore 3 Sunrise Alarm Clock & Sound Machine",
     "category": "Sleep Well",
     "price": 169.0,
@@ -2880,37 +2870,37 @@
     "badge": ""
   },
   {
-    "id": 290,
+    "id": 289,
     "name": "grace & stella Under Eye Gel Patch",
     "category": "Pamper & Unwind",
-    "price": 21.95,
+    "price": 27.95,
     "image": "https://m.media-amazon.com/images/I/71ctIB+-LxL._SX679_.jpg",
     "url": "https://amzn.to/3WftM6q",
     "rating": 4.5,
     "badge": ""
   },
   {
-    "id": 291,
+    "id": 290,
     "name": "BIODANCE Bio-Collagen Real Deep Hydrating Overnight Hydrogel Mask",
     "category": "Pamper & Unwind",
-    "price": 16.9,
+    "price": 19.0,
     "image": "https://m.media-amazon.com/images/I/51Qiwz3ZiaL._SX679_.jpg",
     "url": "https://amzn.to/475DPBa",
     "rating": 4.5,
     "badge": ""
   },
   {
-    "id": 292,
+    "id": 291,
     "name": "grace & stella Under Eye Brightener Roller",
     "category": "Pamper & Unwind",
-    "price": 9.95,
+    "price": 12.95,
     "image": "https://m.media-amazon.com/images/I/71aa2KWHjxL._SX679_.jpg",
     "url": "https://amzn.to/4nw8LjT",
     "rating": 4.0,
     "badge": ""
   },
   {
-    "id": 293,
+    "id": 292,
     "name": "Shower Steamers Aromatherapy Shower Bombs",
     "category": "Stress Relief",
     "price": 19.95,
@@ -2920,7 +2910,7 @@
     "badge": ""
   },
   {
-    "id": 294,
+    "id": 293,
     "name": "Infrared Red Light Therapy Belt for Body Pain",
     "category": "Stress Relief",
     "price": 38.98,
@@ -2930,7 +2920,7 @@
     "badge": ""
   },
   {
-    "id": 295,
+    "id": 294,
     "name": "Leodozzio Wooden Puzzles for Adults",
     "category": "Mindfulness",
     "price": 29.99,
@@ -2940,7 +2930,7 @@
     "badge": ""
   },
   {
-    "id": 296,
+    "id": 295,
     "name": "Ruikiyart Wooden Puzzles for Adults",
     "category": "Stress Relief",
     "price": 29.99,
@@ -2950,7 +2940,7 @@
     "badge": ""
   },
   {
-    "id": 297,
+    "id": 296,
     "name": "52 Lists for Calm: Journaling Inspiration for Soothing Anxiety",
     "category": "Stress Relief",
     "price": 14.91,
@@ -2960,7 +2950,7 @@
     "badge": ""
   },
   {
-    "id": 298,
+    "id": 297,
     "name": "Healing Solutions Bergamot Essential Oil",
     "category": "Stress Relief",
     "price": 10.99,
@@ -2970,7 +2960,7 @@
     "badge": ""
   },
   {
-    "id": 299,
+    "id": 298,
     "name": "OMMO 1800W  BPA Free Blender for Shakes & Smoothies",
     "category": "Thoughtful Gifts",
     "price": 52.49,
@@ -2980,7 +2970,7 @@
     "badge": ""
   },
   {
-    "id": 300,
+    "id": 299,
     "name": "ZenToes Moisturizing Socks for Cracked Heel Treatment",
     "category": "Pamper & Unwind",
     "price": 14.99,
@@ -2990,27 +2980,27 @@
     "badge": ""
   },
   {
-    "id": 301,
+    "id": 300,
     "name": "HoMedics Bubble Mate Foot Spa",
     "category": "Pamper & Unwind",
-    "price": 29.99,
+    "price": 34.99,
     "image": "https://m.media-amazon.com/images/I/714Quc+avmL._AC_SX679_.jpg",
     "url": "https://amzn.to/4qi4QsU",
     "rating": 4.5,
     "badge": ""
   },
   {
-    "id": 302,
+    "id": 301,
     "name": "Jasmyn & Greene Luxury Spa Gift Basket",
     "category": "Pamper & Unwind",
-    "price": 41.95,
+    "price": 39.95,
     "image": "https://m.media-amazon.com/images/I/81bQDe9uXwL._SX679_PIbundle-10,TopRight,0,0_AA679SH20_.jpg",
     "url": "https://amzn.to/47eyZAJ",
     "rating": 5.0,
     "badge": ""
   },
   {
-    "id": 303,
+    "id": 302,
     "name": "Burt's Bees Tips & Toes Gift Box",
     "category": "On The Go Essentials",
     "price": 11.99,
@@ -3020,17 +3010,17 @@
     "badge": ""
   },
   {
-    "id": 304,
+    "id": 303,
     "name": "BFFLOVE Cherry Blossom Spa Gift Set",
     "category": "Pamper & Unwind",
-    "price": 9.99,
+    "price": 10.99,
     "image": "https://m.media-amazon.com/images/I/81hnhg+wkvL._SX679_.jpg",
     "url": "https://amzn.to/4ofY05c",
     "rating": 4.5,
     "badge": ""
   },
   {
-    "id": 305,
+    "id": 304,
     "name": "Magnificent 101 Long-Lasting Pure Sage Healing Crystals Candle",
     "category": "Stress Relief",
     "price": 15.99,
@@ -3040,7 +3030,7 @@
     "badge": ""
   },
   {
-    "id": 306,
+    "id": 305,
     "name": "Chakra Meditation Crystal Scented Candles & Healing Stones Gift Set",
     "category": "Mindfulness",
     "price": 25.26,
@@ -3050,7 +3040,7 @@
     "badge": ""
   },
   {
-    "id": 307,
+    "id": 306,
     "name": "Emily C Ring Holder Necklace",
     "category": "Thoughtful Gifts",
     "price": 69.0,
