@@ -65,6 +65,7 @@ jobs:
           )
           rating_col = find_column(["ratings", "rating", "star"])
           badge_col = find_column(["badge"])
+          status_col = find_column(["product status", "status"])
 
           if name_col is None:
               raise RuntimeError("Could not identify the productname column.")
@@ -86,11 +87,22 @@ jobs:
               name = value(row, name_col)
               if not name:
                   continue
+
+              # Blank status keeps existing products active for backward compatibility.
+              # Only explicitly Active products are published once a status is present.
+              status = value(row, status_col).strip().lower()
+              if status and status != "active":
+                  continue
+
+              product_price = number(value(row, price_col), 0)
+              if product_price <= 0:
+                  continue
+
               gifts.append({
                   "id": row_number,
                   "name": name,
                   "category": value(row, category_col, "Uncategorized") or "Uncategorized",
-                  "price": number(value(row, price_col), 0),
+                  "price": product_price,
                   "image": value(row, image_col),
                   "url": value(row, url_col, "#") or "#",
                   "rating": number(value(row, rating_col), 4.0),
