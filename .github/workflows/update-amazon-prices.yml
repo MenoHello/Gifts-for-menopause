@@ -93,6 +93,19 @@ jobs:
               return token
 
           def resolve_asin(short_url):
+              # First inspect the supplied URL itself. Some valid Amazon links use
+              # /clp/<ASIN> and may reject automated redirect requests.
+              supplied = urllib.parse.urlparse(short_url)
+              supplied_host = (supplied.hostname or "").lower()
+              if supplied_host == "amazon.com" or supplied_host.endswith(".amazon.com"):
+                  direct_match = re.search(
+                      r"/(?:dp|clp|gp/product|gp/aw/d)/([A-Z0-9]{10})(?:[/?]|$)",
+                      supplied.path,
+                      re.I,
+                  )
+                  if direct_match:
+                      return direct_match.group(1).upper(), ""
+
               req = urllib.request.Request(
                   short_url,
                   headers={"User-Agent": "Mozilla/5.0 (compatible; MenoHelloGiftChecker/1.0)"},
@@ -103,7 +116,11 @@ jobs:
               host = (parsed.hostname or "").lower()
               if not (host == "amazon.com" or host.endswith(".amazon.com")):
                   return None, "Link did not resolve to an Amazon.com page."
-              match = re.search(r"/(?:dp|gp/product|gp/aw/d)/([A-Z0-9]{10})(?:[/?]|$)", parsed.path, re.I)
+              match = re.search(
+                  r"/(?:dp|clp|gp/product|gp/aw/d)/([A-Z0-9]{10})(?:[/?]|$)",
+                  parsed.path,
+                  re.I,
+              )
               if not match:
                   return None, "Amazon link did not resolve to a recognizable product page."
               return match.group(1).upper(), ""
@@ -191,6 +208,10 @@ jobs:
 
           for start in range(0, len(resolved), 10):
               batch = resolved[start:start + 10]
+              batch_number = start // 10 + 1
+              print(f"\nAmazon API batch {batch_number}:")
+              for product in batch:
+                  print(f"  REQUESTED | row {product['row']} | {product['name']} | ASIN {product['asin']}")
               result = request_json(
                   "https://creatorsapi.amazon/catalog/v1/getItems",
                   {
@@ -211,14 +232,24 @@ jobs:
               returned_items = container.get("items", [])
               by_asin = {str(item.get("asin", "")).upper(): item for item in returned_items}
 
-              for error in result.get("errors", []):
-                  print("Amazon item-level response: " + str(error.get("code", "Unknown")))
+              errors = result.get("errors", [])
+              if errors:
+                  for error in errors:
+                      # Preserve the complete diagnostic fields so an item-specific
+                      # error can be matched to its ASIN on the next review.
+                      print("AMAZON API ERROR | batch " + str(batch_number) + " | " + json.dumps(error, sort_keys=True))
+              else:
+                  print(f"Amazon API batch {batch_number}: no item-level errors.")
 
               for product in batch:
                   item = by_asin.get(product["asin"])
                   if not item:
-                      note = "Amazon Creators API did not return this ASIN; needs manual review."
-                      print(f"REVIEW | row {product['row']} | {product['name']} | {note}")
+                      note = (
+                          "Amazon Creators API did not return this ASIN. "
+                          + ("An item-level error occurred in this 10-product batch; " if errors else "")
+                          + "No price was changed; needs manual review."
+                      )
+                      print(f"REVIEW | row {product['row']} | {product['name']} | ASIN {product['asin']} | {note}")
                       updates.append({"url": product["url"], "status": "Review", "note": note})
                       continue
 
