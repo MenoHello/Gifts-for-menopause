@@ -26,14 +26,14 @@ jobs:
 
       - name: Check Amazon products and update Google Sheets
         env:
-          AMAZON_CREDENTIAL_ID: \${{ secrets.AMAZON_CREDENTIAL_ID }}
-          AMAZON_CREDENTIAL_SECRET: \${{ secrets.AMAZON_CREDENTIAL_SECRET }}
-          AMAZON_CREDENTIAL_VERSION: \${{ secrets.AMAZON_CREDENTIAL_VERSION }}
+          AMAZON_CREDENTIAL_ID: ${{ secrets.AMAZON_CREDENTIAL_ID }}
+          AMAZON_CREDENTIAL_SECRET: ${{ secrets.AMAZON_CREDENTIAL_SECRET }}
+          AMAZON_CREDENTIAL_VERSION: ${{ secrets.AMAZON_CREDENTIAL_VERSION }}
           AMAZON_PARTNER_TAG: menohello-20
-          GOOGLE_SHEETS_WEB_APP_URL: \${{ secrets.GOOGLE_SHEETS_WEB_APP_URL }}
-          GOOGLE_SHEETS_WEB_APP_SECRET: \${{ secrets.GOOGLE_SHEETS_WEB_APP_SECRET }}
-          PRODUCT_LIMIT: \${{ inputs.limit }}
-          DRY_RUN: \${{ inputs.dry_run }}
+          GOOGLE_SHEETS_WEB_APP_URL: ${{ secrets.GOOGLE_SHEETS_WEB_APP_URL }}
+          GOOGLE_SHEETS_WEB_APP_SECRET: ${{ secrets.GOOGLE_SHEETS_WEB_APP_SECRET }}
+          PRODUCT_LIMIT: ${{ inputs.limit }}
+          DRY_RUN: ${{ inputs.dry_run }}
         run: |
           python - <<'PY'
           import csv
