@@ -73,9 +73,16 @@ jobs:
               if headers:
                   request_headers.update(headers)
               req = urllib.request.Request(url, data=data, headers=request_headers, method=method)
-              with urllib.request.urlopen(req, timeout=35) as response:
-                  raw = response.read().decode("utf-8")
-                  return json.loads(raw) if raw else {}
+
+              try:
+                  with urllib.request.urlopen(req, timeout=35) as response:
+                      raw = response.read().decode("utf-8")
+                      return json.loads(raw) if raw else {}
+              except urllib.error.HTTPError as exc:
+                  error_body = exc.read().decode("utf-8", errors="replace")
+                  print(f"HTTP ERROR {exc.code} | URL: {url}")
+                  print(f"SERVER RESPONSE: {error_body[:4000]}")
+                  raise
 
           def get_access_token():
               result = request_json(
