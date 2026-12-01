@@ -232,11 +232,15 @@ jobs:
           resolved = []
           updates = []
           for product in products:
-              # A saved ASIN is authoritative and avoids unnecessary short-link redirects.
-              if product["asin"]:
+              # Amazon accepts 10-character ASINs, including 10-digit ISBNs.
+              # Invalid saved values must not be sent in an API batch; try the product link instead.
+              saved_asin = product["asin"]
+              if saved_asin and re.fullmatch(r"(?:[0-9]{9}[0-9X]|[A-Z][A-Z0-9]{9})", saved_asin):
                   resolved.append(product)
-                  print(f"ASIN FOUND | row {product['row']} | {product['name']} | {product['asin']}")
+                  print(f"ASIN FOUND | row {product['row']} | {product['name']} | {saved_asin}")
                   continue
+              if saved_asin:
+                  print(f"INVALID SAVED ASIN | row {product['row']} | {product['name']} | {saved_asin} | trying Amazon link")
               try:
                   asin, link_note = resolve_asin(product["url"])
                   if not asin:
